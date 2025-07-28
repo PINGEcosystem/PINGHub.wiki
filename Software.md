@@ -3,7 +3,7 @@ Below is a curated list of software that we use with fishfinder sonar recordings
 
 # Sonar Log Processing
 
-## Open-source
+## Free
 
 ### PINGMapper
 
@@ -21,7 +21,7 @@ It is a tiny C# app, which is able to read SL3 sonar log files made by Lowrance 
 - [GitHub](https://github.com/halmaia/SL3Reader)
 
 
-## Closed-source
+## Paid
 
 ### BioBase
 
@@ -75,7 +75,7 @@ Detect & locate crab pots from Humminbird sonar recordings with ML.
 
 # Modeling
 
-## Open-Source
+## Free
 
 ### Segmentation Gym
 
@@ -90,7 +90,7 @@ Collection of python repositories for working with Roboflow.
 - [GitHub](https://github.com/roboflow)
 
 
-## Closed-Source
+## Paid
 
 ### Roboflow
 
@@ -100,7 +100,7 @@ Everything you need to build and deploy computer vision applications.
 
 # Model Dataset Labeling
 
-## Open-Source
+## Free
 
 ### Doodler
 
@@ -108,7 +108,7 @@ Doodler. A web application built with plotly/dash for image segmentation with mi
 
 - [GitHub](https://github.com/Doodleverse/dash_doodler)
 
-## Closed-Source
+## Paid
 
 ### Roboflow
 

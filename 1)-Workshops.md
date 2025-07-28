@@ -67,7 +67,7 @@ We invite scientists, researchers, biologists, and natural resource managers at 
 <details>
 <summary>More Information</summary>
 
-## Description
+### Description
 The goals of the day include learning how to use side-scan sonar to identify crab pots, mounting mobile kits on boats, and best practices for collecting great information.
 
 ### Instructors

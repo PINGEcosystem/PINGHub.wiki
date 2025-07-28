@@ -1,20 +1,20 @@
 We provide workshops to help scientists learn how to incorporate fishfinders into their research. Below are a list of workshops and corresponding materials  (if available). If you are interested in hosting a future event, please reach out to [Cameron Bodine](mailto:bodine.cs@gmail.com).
 
 # 2025
-* Side-Scan Sonar: Cutting Edge Tools and Techniques for Managing Habitat and Fisheries [Website](https://www.xcdsystem.com/afs/program/b3blh5Z/index.cfm)
+## Side-Scan Sonar: Cutting Edge Tools and Techniques for Managing Habitat and Fisheries 
+
+* [Website](https://www.xcdsystem.com/afs/program/b3blh5Z/index.cfm)
+* August 10, 2025
+* American Fisheries Conference Annual Meeting, San Antonio, Texas, USA
 
 <details>
 <summary>More Information</summary>
-
-* August 10, 2025
-* American Fisheries Conference Annual Meeting
-* San Antonio, Texas, USA
 
 ## Description
 Low-cost recreation-grade sonar systems (or fishfinders) are common to natural resource management agencies for near real-time navigation and locating aquatic habitats and organisms. However, managers are often unaware the sonar imagery can be readily recorded and provide a wealth of temporal and spatial information for management use. Perhaps the greatest challenge to broader application is a limited understanding of how-to post-process data collected with these systems and classify features in an efficient and reproducible manner. A new phase is underway, transitioning from laborious and time prohibitive manual processing and classification to automated approaches leveraging open-source tools and artificial intelligence. We invite scientists, researchers, biologists, and natural resource managers at all levels of professional stature to attend our workshop and learn how low-cost sonar technology may be used in habitat and fisheries management. We will teach participants on all stages of data acquisition and interpretation, including a general overview of the technology, how to conduct standardized surveys, convert proprietary data to imagery, interpret imagery, apply machine learning tools to classify features, and finally discuss management implications. We will demonstrate and provide hands-on activities for processing sonar datasets we provide or that participants bring with them and offer ample time to discuss management topics in their region and how sonar techniques may be applied to meet their needs. In addition, we will provide participants with an up-to-date literature database of side-scan sonar papers including both foundational and recent studies for reference. Market demand in the recreation-sector drives manufacture competition to develop the next generation of highest quality and low-cost sonar systems. This dynamic provides a wealth of opportunity for fisheries researchers to develop techniques to improve management efficacy. Therefore, we anticipate providing ongoing continuing education courses as technology progresses.
 
 ## Instructors
-* Cameron Bodine, Northern Arizona University
+* Cameron Bodine, University of Delaware
 * Jesse Fischer, US Geological Survey
 * Adam Kaeser, US Fish & Wildlife Service
 * Josey Ridgway, US Geological Survey
@@ -32,14 +32,14 @@ Low-cost recreation-grade sonar systems (or fishfinders) are common to natural r
 
 
 # 2024
-* Side Scan Sonar: Cutting-Edge Tools and Techniques for Managing Habitat and Fisheries [Website](https://www.xcdsystem.com/afs/program/y7rKVr9/index.cfm?pgid=1485&sid=41258)
+## Side Scan Sonar: Cutting-Edge Tools and Techniques for Managing Habitat and Fisheries
+
+* [Website](https://www.xcdsystem.com/afs/program/y7rKVr9/index.cfm?pgid=1485&sid=41258)
+* September 15, 2024
+* American Fisheries Conference Annual Meeting, Honolulu, Hawaii, USA
 
 <details>
 <summary>More Information</summary>
-
-* September 15, 2024
-* American Fisheries Conference Annual Meeting
-* Honolulu, Hawaii, USA
 
 ## Description
 Low-cost recreation-grade sonar systems (or fishfinders) are common to natural resource management agencies for near real-time navigation and locating aquatic habitats and organisms. However, managers are often unaware the sonar imagery can be readily recorded and provide a wealth of temporal and spatial information for management use. 
@@ -58,4 +58,33 @@ We invite scientists, researchers, biologists, and natural resource managers at 
 
 </details>
 
+## Fishfinders for Stewardship Workshop: Marine Debris Removal
+
+* [Website](https://www.udel.edu/academics/colleges/ceoe/delaware-sea-grant/extension/healthy-coastal-ecosystems/derelict-crab-pots/)
+* October 22, 2024
+* University of Delaware & Delaware Sea Grant, Lewes, DE, USA
+
+<details>
+<summary>More Information</summary>
+
+## Description
+The goals of the day include learning how to use side-scan sonar to identify crab pots, mounting mobile kits on boats, and best practices for collecting great information.
+
+## Instructors
+* Cameron Bodine, University of Delaware
+* Vince Capone, Black Laser Learning
+* Brittany Haywood, Delaware Sea Grant
+* Jared Wierzbicki, University of Delaware
+
+## Sessions
+[Slides](https://github.com/user-attachments/files/21473460/Fishfinders.for.Stewardship.Slides.-.Shared.pdf)
+
+1. Welcome. Haywood, B.
+2. Introduction to Side-Scan Sonar. Bodine, C.
+3. Side-Scan Sonar Setup. Wierzbicki, J.
+4. Operation. Bodine, C.
+5. Visual Analysis. Bodine, C. & Capone, V.
+6. Surveying. Bodine, C. & Capone, V.
+
+</details>
 

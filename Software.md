@@ -34,6 +34,8 @@ BioBase is the premier cloud solution for the automated processing, mapping and 
 The main focus of SonarTRX software is the generation of geo-referenced raster images from sidescan sonar recordings. SonarTRX can also be used to extract depth (echo soundings) from these recordings, for bathymetric processing with GIS or 3'rd party terrain processing utilities. SonarTRX can be part of a very affordable tool-kit for exploring & mapping the seabed from your kayak, jet ski or small boat.
 
 - [Website](https://www.sonartrx.com/)
+- [Tutorial](https://github.com/user-attachments/files/21476539/Bodine_SonarTRX_SideScanSonarProcessingANDInterpretation.pdf) by Bodine, C.
+
 
 ### Reefmaster
 

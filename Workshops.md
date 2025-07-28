@@ -1,0 +1,61 @@
+We provide workshops to help scientists learn how to incorporate fishfinders into their research. Below are a list of workshops and corresponding materials  (if available). If you are interested in hosting a future event, please reach out to [Cameron Bodine](mailto:bodine.cs@gmail.com).
+
+# 2025
+* Side-Scan Sonar: Cutting Edge Tools and Techniques for Managing Habitat and Fisheries [Website](https://www.xcdsystem.com/afs/program/b3blh5Z/index.cfm)
+
+<details>
+<summary>More Information</summary>
+
+* August 10, 2025
+* American Fisheries Conference Annual Meeting
+* San Antonio, Texas, USA
+
+## Description
+Low-cost recreation-grade sonar systems (or fishfinders) are common to natural resource management agencies for near real-time navigation and locating aquatic habitats and organisms. However, managers are often unaware the sonar imagery can be readily recorded and provide a wealth of temporal and spatial information for management use. Perhaps the greatest challenge to broader application is a limited understanding of how-to post-process data collected with these systems and classify features in an efficient and reproducible manner. A new phase is underway, transitioning from laborious and time prohibitive manual processing and classification to automated approaches leveraging open-source tools and artificial intelligence. We invite scientists, researchers, biologists, and natural resource managers at all levels of professional stature to attend our workshop and learn how low-cost sonar technology may be used in habitat and fisheries management. We will teach participants on all stages of data acquisition and interpretation, including a general overview of the technology, how to conduct standardized surveys, convert proprietary data to imagery, interpret imagery, apply machine learning tools to classify features, and finally discuss management implications. We will demonstrate and provide hands-on activities for processing sonar datasets we provide or that participants bring with them and offer ample time to discuss management topics in their region and how sonar techniques may be applied to meet their needs. In addition, we will provide participants with an up-to-date literature database of side-scan sonar papers including both foundational and recent studies for reference. Market demand in the recreation-sector drives manufacture competition to develop the next generation of highest quality and low-cost sonar systems. This dynamic provides a wealth of opportunity for fisheries researchers to develop techniques to improve management efficacy. Therefore, we anticipate providing ongoing continuing education courses as technology progresses.
+
+## Instructors
+* Cameron Bodine, Northern Arizona University
+* Jesse Fischer, US Geological Survey
+* Adam Kaeser, US Fish & Wildlife Service
+* Josey Ridgway, US Geological Survey
+
+## Sessions
+1. Introduction to Low-Cost Side Scan Sonar Applications. _Kaeser, A._
+2. Habitat Mapping. _Bodine, C._
+3. Side-Scan Sonar Fish Assessments. _Ridgway, J._
+4. Survey Design, Emerging Technologies, & Case Studies. _Fischer, J._
+5. Hands-on: Habitat Mapping. _Bodine, C._
+6. Hands-on: Fish Assessments. _Ridgway, J._
+
+</details>
+
+
+
+# 2024
+* Side Scan Sonar: Cutting-Edge Tools and Techniques for Managing Habitat and Fisheries [Website](https://www.xcdsystem.com/afs/program/y7rKVr9/index.cfm?pgid=1485&sid=41258)
+
+<details>
+<summary>More Information</summary>
+
+* September 15, 2024
+* American Fisheries Conference Annual Meeting
+* Honolulu, Hawaii, USA
+
+## Description
+Low-cost recreation-grade sonar systems (or fishfinders) are common to natural resource management agencies for near real-time navigation and locating aquatic habitats and organisms. However, managers are often unaware the sonar imagery can be readily recorded and provide a wealth of temporal and spatial information for management use. 
+
+We invite scientists, researchers, biologists, and natural resource managers at all levels of professional stature to attend our workshop and learn how low-cost sonar technology may be used in habitat and fisheries management. We will teach participants on all stages of data acquisition and interpretation, including a general overview of the technology, how to conduct standardized surveys, convert proprietary data to imagery, interpret imagery, apply machine learning tools to classify features, and finally discuss management implications. We will demonstrate data processing techniques using sonar datasets we provide and offer participants ample time to discuss management topics in their region and how sonar techniques may be applied to meet their needs. In addition, we will provide participants with an up-to-date literature database of side scan sonar papers including both foundational and recent studies for reference. 
+
+## Instructors
+* Cameron Bodine, Northern Arizona University
+* Adam Kaeser, US Fish & Wildlife Service
+* Josey Ridgway, US Geological Survey
+
+## Sessions
+1. Kaeser, A. Introduction to Low-Cost Side Scan Sonar Applications.
+2. Bodine, C. Habitat Mapping [Slides](https://github.com/user-attachments/files/21472943/Session.2.Habitat.Mapping.pdf).
+3. Ridgway, J. Side-Scan Sonar Fish Assessments.
+
+</details>
+
+

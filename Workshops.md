@@ -10,16 +10,16 @@ We provide workshops to help scientists learn how to incorporate fishfinders int
 <details>
 <summary>More Information</summary>
 
-## Description
+### Description
 Low-cost recreation-grade sonar systems (or fishfinders) are common to natural resource management agencies for near real-time navigation and locating aquatic habitats and organisms. However, managers are often unaware the sonar imagery can be readily recorded and provide a wealth of temporal and spatial information for management use. Perhaps the greatest challenge to broader application is a limited understanding of how-to post-process data collected with these systems and classify features in an efficient and reproducible manner. A new phase is underway, transitioning from laborious and time prohibitive manual processing and classification to automated approaches leveraging open-source tools and artificial intelligence. We invite scientists, researchers, biologists, and natural resource managers at all levels of professional stature to attend our workshop and learn how low-cost sonar technology may be used in habitat and fisheries management. We will teach participants on all stages of data acquisition and interpretation, including a general overview of the technology, how to conduct standardized surveys, convert proprietary data to imagery, interpret imagery, apply machine learning tools to classify features, and finally discuss management implications. We will demonstrate and provide hands-on activities for processing sonar datasets we provide or that participants bring with them and offer ample time to discuss management topics in their region and how sonar techniques may be applied to meet their needs. In addition, we will provide participants with an up-to-date literature database of side-scan sonar papers including both foundational and recent studies for reference. Market demand in the recreation-sector drives manufacture competition to develop the next generation of highest quality and low-cost sonar systems. This dynamic provides a wealth of opportunity for fisheries researchers to develop techniques to improve management efficacy. Therefore, we anticipate providing ongoing continuing education courses as technology progresses.
 
-## Instructors
+### Instructors
 * Cameron Bodine, University of Delaware
 * Jesse Fischer, US Geological Survey
 * Adam Kaeser, US Fish & Wildlife Service
 * Josey Ridgway, US Geological Survey
 
-## Sessions
+### Sessions
 1. Introduction to Low-Cost Side Scan Sonar Applications. _Kaeser, A._
 2. Habitat Mapping. _Bodine, C._
 3. Side-Scan Sonar Fish Assessments. _Ridgway, J._
@@ -41,17 +41,17 @@ Low-cost recreation-grade sonar systems (or fishfinders) are common to natural r
 <details>
 <summary>More Information</summary>
 
-## Description
+### Description
 Low-cost recreation-grade sonar systems (or fishfinders) are common to natural resource management agencies for near real-time navigation and locating aquatic habitats and organisms. However, managers are often unaware the sonar imagery can be readily recorded and provide a wealth of temporal and spatial information for management use. 
 
 We invite scientists, researchers, biologists, and natural resource managers at all levels of professional stature to attend our workshop and learn how low-cost sonar technology may be used in habitat and fisheries management. We will teach participants on all stages of data acquisition and interpretation, including a general overview of the technology, how to conduct standardized surveys, convert proprietary data to imagery, interpret imagery, apply machine learning tools to classify features, and finally discuss management implications. We will demonstrate data processing techniques using sonar datasets we provide and offer participants ample time to discuss management topics in their region and how sonar techniques may be applied to meet their needs. In addition, we will provide participants with an up-to-date literature database of side scan sonar papers including both foundational and recent studies for reference. 
 
-## Instructors
+### Instructors
 * Cameron Bodine, Northern Arizona University
 * Adam Kaeser, US Fish & Wildlife Service
 * Josey Ridgway, US Geological Survey
 
-## Sessions
+### Sessions
 1. Kaeser, A. Introduction to Low-Cost Side Scan Sonar Applications.
 2. Bodine, C. Habitat Mapping [Slides](https://github.com/user-attachments/files/21472943/Session.2.Habitat.Mapping.pdf).
 3. Ridgway, J. Side-Scan Sonar Fish Assessments.
@@ -70,13 +70,13 @@ We invite scientists, researchers, biologists, and natural resource managers at 
 ## Description
 The goals of the day include learning how to use side-scan sonar to identify crab pots, mounting mobile kits on boats, and best practices for collecting great information.
 
-## Instructors
+### Instructors
 * Cameron Bodine, University of Delaware
 * Vince Capone, Black Laser Learning
 * Brittany Haywood, Delaware Sea Grant
 * Jared Wierzbicki, University of Delaware
 
-## Sessions
+### Sessions
 [Slides](https://github.com/user-attachments/files/21473460/Fishfinders.for.Stewardship.Slides.-.Shared.pdf)
 
 1. Welcome. Haywood, B.

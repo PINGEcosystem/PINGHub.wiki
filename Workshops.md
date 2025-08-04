@@ -24,7 +24,7 @@ Low-cost recreation-grade sonar systems (or fishfinders) are common to natural r
 2. Habitat Mapping. _Bodine, C._
 3. Side-Scan Sonar Fish Assessments. _Ridgway, J._
 4. Survey Design, Emerging Technologies, & Case Studies. _Fischer, J._
-5. Hands-on: Habitat Mapping. _Bodine, C._
+5. Hands-on: Habitat Mapping. _Bodine, C._ [[The PINGMapper Handbook v1.0]](https://cameronbodine.github.io/PINGMapper/docs/tutorials/Handbook.html)
 6. Hands-on: Fish Assessments. _Ridgway, J._
 
 </details>
@@ -53,7 +53,7 @@ We invite scientists, researchers, biologists, and natural resource managers at 
 
 ### Sessions
 1. Kaeser, A. Introduction to Low-Cost Side Scan Sonar Applications.
-2. Bodine, C. Habitat Mapping [Slides](https://github.com/user-attachments/files/21472943/Session.2.Habitat.Mapping.pdf).
+2. Bodine, C. Habitat Mapping [[Slides]](https://github.com/user-attachments/files/21472943/Session.2.Habitat.Mapping.pdf).
 3. Ridgway, J. Side-Scan Sonar Fish Assessments.
 
 </details>

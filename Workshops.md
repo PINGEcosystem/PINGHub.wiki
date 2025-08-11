@@ -20,12 +20,12 @@ Low-cost recreation-grade sonar systems (or fishfinders) are common to natural r
 * Josey Ridgway, US Geological Survey
 
 ### Sessions
-1. Introduction to Low-Cost Side Scan Sonar Applications. _Kaeser, A._
-2. Habitat Mapping. _Bodine, C._
+1. Introduction to Low-Cost Side Scan Sonar Applications. _Kaeser, A._ [[Slides]](https://drive.google.com/file/d/1dqNrKw5Y_2luP0L9IgX_gLD1KT3Y3nLc/view?usp=sharing)
+2. Post-Process & Habitat Mapping. _Bodine, C._ [[Slides]](https://drive.google.com/file/d/15KBP_H_esf-Sf3NLbfi_kPkKMzcQuxmr/view?usp=sharing)
 3. Side-Scan Sonar Fish Assessments. _Ridgway, J._
 4. Survey Design, Emerging Technologies, & Case Studies. _Fischer, J._
 5. Hands-on: Habitat Mapping. _Bodine, C._ [[The PINGMapper Handbook v1.0]](https://cameronbodine.github.io/PINGMapper/docs/tutorials/Handbook.html)
-6. Hands-on: Fish Assessments. _Ridgway, J._
+6. Hands-on: Fish Assessments. _Ridgway, J._ [[Materials]](https://drive.google.com/drive/folders/1dF1VYnN35Z46WbEi90003v9FaBx3vVT7?usp=sharing)
 
 </details>
 
@@ -52,9 +52,9 @@ We invite scientists, researchers, biologists, and natural resource managers at 
 * Josey Ridgway, US Geological Survey
 
 ### Sessions
-1. Kaeser, A. Introduction to Low-Cost Side Scan Sonar Applications.
-2. Bodine, C. Habitat Mapping [[Slides]](https://github.com/user-attachments/files/21472943/Session.2.Habitat.Mapping.pdf).
-3. Ridgway, J. Side-Scan Sonar Fish Assessments.
+1. Introduction to Low-Cost Side Scan Sonar Applications. _Kaeser, A._
+2. Habitat Mapping. _Bodine, C._ [[Slides]](https://github.com/user-attachments/files/21472943/Session.2.Habitat.Mapping.pdf).
+3. Side-Scan Sonar Fish Assessments. _Ridgway, J._
 
 </details>
 
@@ -79,12 +79,12 @@ The goals of the day include learning how to use side-scan sonar to identify cra
 ### Sessions
 [Slides](https://github.com/user-attachments/files/21473460/Fishfinders.for.Stewardship.Slides.-.Shared.pdf)
 
-1. Welcome. Haywood, B.
-2. Introduction to Side-Scan Sonar. Bodine, C.
-3. Side-Scan Sonar Setup. Wierzbicki, J.
-4. Operation. Bodine, C.
-5. Visual Analysis. Bodine, C. & Capone, V.
-6. Surveying. Bodine, C. & Capone, V.
+1. Welcome. _Haywood, B._
+2. Introduction to Side-Scan Sonar. _Bodine, C._
+3. Side-Scan Sonar Setup. _Wierzbicki, J._
+4. Operation. _Bodine, C._
+5. Visual Analysis. _Bodine, C. & Capone, V._
+6. Surveying. _Bodine, C. & Capone, V._
 
 </details>
 

@@ -21,6 +21,16 @@ It is a tiny C# app, which is able to read SL3 sonar log files made by Lowrance 
 - [GitHub](https://github.com/halmaia/SL3Reader)
 
 
+### SidescanTools
+
+Welcome to SidescanTools, an open-source software to read andprocess data from side-scan sonar instruments. This tool can be used to create high-resolution 2D images of the sea floor. The data can be processed to reduce noise, apply slant-range correction and gain normalisation on a set of side-scan files. They can then be exported as .geotiff or simple .png files. As of now, SidescanTools can process and read data from two formats:
+
+.jsf: open file format by EdgeTech
+.xtf: cross-platform readable file format
+
+- [GitHub](https://github.com/sonoware/sidescantools)
+
+
 ## Paid
 
 ### BioBase

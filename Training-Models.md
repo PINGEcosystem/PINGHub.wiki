@@ -1,0 +1,2 @@
+# Roboflow Notebooks
+Roboflow makes notebooks to train models locally, on Google Colab, or with their API. Their repository is cloned in PING Ecosystem for reference. **NOTE: These notebooks are developed by Roboflow and are not the intellectual property of PING Ecosystem*

@@ -100,6 +100,13 @@ Collection of python repositories for working with Roboflow.
 
 - [GitHub](https://github.com/roboflow)
 
+#### Roboflow Notebooks
+
+Roboflow makes notebooks to train models locally, on Google Colab, or with their API.
+
+- [GitHub](https://github.com/roboflow/notebooks)
+- [PING Ecosystem Fork](https://github.com/PINGEcosystem/rf-notebooks)
+
 
 ## Paid
 

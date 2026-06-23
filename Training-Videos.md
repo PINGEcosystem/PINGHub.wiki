@@ -2,6 +2,8 @@
 # Free
 ## Crab Pot Quest
 
+[![Watch the video](https://img.youtube.com/vi/-x3Jh7Oa8CA/hqdefault.jpg)](https://youtu.be/-x3Jh7Oa8CA)
+
 * [YouTube Playlist](https://www.youtube.com/playlist?list=PLoPslT-m1sgR-Wlk0M8ALHO7qiTEM1NvI)
 * [Project Website](https://www.udel.edu/academics/colleges/ceoe/delaware-sea-grant/extension/healthy-coastal-ecosystems/derelict-crab-pots/)
 
@@ -12,9 +14,15 @@
 
 ## PINGMapper Demo's
 
-[![Watch the video](https://img.youtube.com/vi/bwiLJIySY9g/maxresdefault.jpg)](https://youtu.be/bwiLJIySY9g)
+### [Export Sonar Mosaic](https://youtu.be/bwiLJIySY9g)
 
+[![Watch the video](https://img.youtube.com/vi/bwiLJIySY9g/hqdefault.jpg)](https://youtu.be/bwiLJIySY9g)
 
+### [Export Substrate Map](https://youtu.be/KEdPirb45-U)
+[![Watch the video](https://img.youtube.com/vi/KEdPirb45-U/hqdefault.jpg)](https://youtu.be/KEdPirb45-U)
+
+### [Filter Sonar Log - Time](https://youtu.be/XN9wy9TfHaM)
+[![Watch the video](https://img.youtube.com/vi/XN9wy9TfHaM/hqdefault.jpg)](https://youtu.be/XN9wy9TfHaM)
 
 # Paid
 

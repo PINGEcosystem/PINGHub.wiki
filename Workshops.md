@@ -1,5 +1,26 @@
 We provide workshops to help scientists learn how to incorporate fishfinders into their research. Below are a list of workshops and corresponding materials  (if available). If you are interested in hosting a future event, please reach out to [Cameron Bodine](mailto:bodine.cs@gmail.com).
 
+# 2026
+## PING Mapper: Capabilities, Workflows, & Use Cases
+
+* June 25, 2026
+* MonStur Workshop, Vienna, Austria
+
+<details>
+<summary>More Information</summary>
+
+### Description
+Invited side-scan sonar workshop delivered to MonStur project partners focused on sturgeon conservation on the Danube River.
+
+### Instructors
+* Cameron Bodine, University of Delaware
+
+### Materials
+
+
+</details>
+
+
 # 2025
 ## Side-Scan Sonar: Cutting Edge Tools and Techniques for Managing Habitat and Fisheries 
 

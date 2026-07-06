@@ -16,6 +16,10 @@ Invited side-scan sonar workshop delivered to MonStur project partners focused o
 * Cameron Bodine, University of Delaware
 
 ### Materials
+* [Presentation](https://github.com/PINGEcosystem/PINGHub/releases/download/workshop/2026_MonStur_PINGMapper-Overview.pdf)
+* [Demo: Sonar Mosaic](https://youtu.be/bwiLJIySY9g)
+* [Demo: Substrate](https://youtu.be/KEdPirb45-U)
+* [Demo: Filter by time](https://youtu.be/XN9wy9TfHaM)
 
 
 </details>

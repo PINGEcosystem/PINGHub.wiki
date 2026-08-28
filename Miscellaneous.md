@@ -23,7 +23,7 @@ The original source material for most of the items on this website are in the [M
 
 </details>
 
-## GK Consulting
+## Fundamentals of Side Scan Sonar - GK Consulting
 
 * [Website](https://2kozak.com/index.html)
 * [Fundamentals of Side Scan Sonar](https://2kozak.com/SSS%20Training%20GK%20Consulting%20Master%20w%20Applications%20rev%203A%20Dec%209%202025.pdf)
@@ -48,3 +48,5 @@ demonstration data set that accompanies this Guide.
 * Thom Litts, Georgia Department of Natural Resources
 
 </details>
+
+** SonarTRX Side-Scan Sonar Processing

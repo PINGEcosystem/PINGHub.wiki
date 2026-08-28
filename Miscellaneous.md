@@ -49,6 +49,19 @@ demonstration data set that accompanies this Guide.
 
 </details>
 
+## Generate Bathymetric Maps in GIS
+
+* [Download](https://github.com/user-attachments/files/31566506/SonarDepthMapProcessing.pdf)
+
+### Authors
+* Cameron Bodine
+
 ## SonarTRX Side-Scan Sonar Processing Guide
 
-[Download](https://github.com/user-attachments/files/31564970/SideScanSonarProcessingANDInterpretation.pdf)
+* [Download](https://github.com/user-attachments/files/31564970/SideScanSonarProcessingANDInterpretation.pdf)
+
+### Authors
+* Cameron Bodine
+
+
+

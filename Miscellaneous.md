@@ -49,4 +49,6 @@ demonstration data set that accompanies this Guide.
 
 </details>
 
-** SonarTRX Side-Scan Sonar Processing
+** SonarTRX Side-Scan Sonar Processing Guide
+
+[Download](https://github.com/user-attachments/files/31564970/SideScanSonarProcessingANDInterpretation.pdf)
